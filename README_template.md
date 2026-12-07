@@ -36,7 +36,7 @@
 该内容会自动定时更新， 数据更新时间：{update_time}
 
 > [!NOTE]
-> 由于项目搭建在Github Aciton，延时数据获取于Github Action 虚拟主机网络环境，请自行测试可用性，建议使用本地网络环境自动设置。
+> 由于项目搭建在Github Action，延时数据获取于Github Action 虚拟主机网络环境，请自行测试可用性，建议使用本地网络环境自动设置。
 
 #### 2.1.3 修改 hosts 文件
 
