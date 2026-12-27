@@ -1,21 +1,21 @@
 # Tmdb Hosts Start
-2600:9000:250a:ee00:10:db24:6940:93a1              tmdb.org
-2600:9000:2202:ea00:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:2870:7200:5:da10:7440:93a1               files.tmdb.org
-2600:9000:28a0:5200:e:5373:440:93a1                themoviedb.org
-2600:9000:286d:6200:c:174a:c400:93a1               api.themoviedb.org
-2600:9000:28a0:9000:e:5373:440:93a1                www.themoviedb.org
-2600:9000:286a:1400:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a02::1211:1                             image.tmdb.org
-2400:52e0:1a02::876:1                              images.tmdb.org
-2600:9000:2202:a200:1d:d7f6:39d6:dba1              ia.media-imdb.com
-2600:9000:20a9:1c00:1d:d7f6:39d6:dba1              ia.media-imdb.com
-2a04:4e42:600::272                                 f.media-amazon.com
-2606:4700:20::ac43:4a92                            images.fanart.tv
-2606:4700:20::681a:d7e                             fanart.tv
-2606:4700:10::6814:e50                             api.trakt.tv
-2606:4700:10::6814:e50                             trakt.tv
-# Update time: 2026-12-27T09:20:31+08:00
+2600:9000:2340:e800:10:db24:6940:93a1              tmdb.org
+2600:9000:2015:de00:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:27da:7200:5:da10:7440:93a1               files.tmdb.org
+2600:9000:233d:7e00:e:5373:440:93a1                themoviedb.org
+2600:9000:287c:7a00:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:233d:8800:e:5373:440:93a1                www.themoviedb.org
+2600:9000:2137:6600:16:e4a1:eb00:93a1              auth.themoviedb.org
+2400:52e0:1a00::940:1                              image.tmdb.org
+2400:52e0:1a00::1068:1                             images.tmdb.org
+2600:9000:2137:3a00:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2600:1418:a000:3::1728:63cb                        ia.media-imdb.com
+2a04:4e42:200::272                                 f.media-amazon.com
+2606:4700:20::681a:c7e                             images.fanart.tv
+2606:4700:20::681a:c7e                             fanart.tv
+2606:4700:10::6814:d50                             api.trakt.tv
+2606:4700:10::6814:d50                             trakt.tv
+# Update time: 2026-12-28T00:54:16+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
